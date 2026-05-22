@@ -1,0 +1,14 @@
+C:\Users\charl\InventoryBatchSystem\bin\Debug\net10.0\InventoryBatchSystem.exe
+C:\Users\charl\InventoryBatchSystem\bin\Debug\net10.0\InventoryBatchSystem.deps.json
+C:\Users\charl\InventoryBatchSystem\bin\Debug\net10.0\InventoryBatchSystem.runtimeconfig.json
+C:\Users\charl\InventoryBatchSystem\bin\Debug\net10.0\InventoryBatchSystem.dll
+C:\Users\charl\InventoryBatchSystem\bin\Debug\net10.0\InventoryBatchSystem.pdb
+C:\Users\charl\InventoryBatchSystem\obj\Debug\net10.0\InventoryBatchSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\charl\InventoryBatchSystem\obj\Debug\net10.0\InventoryBatchSystem.AssemblyInfoInputs.cache
+C:\Users\charl\InventoryBatchSystem\obj\Debug\net10.0\InventoryBatchSystem.AssemblyInfo.cs
+C:\Users\charl\InventoryBatchSystem\obj\Debug\net10.0\InventoryBatchSystem.csproj.CoreCompileInputs.cache
+C:\Users\charl\InventoryBatchSystem\obj\Debug\net10.0\InventoryBatchSystem.dll
+C:\Users\charl\InventoryBatchSystem\obj\Debug\net10.0\refint\InventoryBatchSystem.dll
+C:\Users\charl\InventoryBatchSystem\obj\Debug\net10.0\InventoryBatchSystem.pdb
+C:\Users\charl\InventoryBatchSystem\obj\Debug\net10.0\InventoryBatchSystem.genruntimeconfig.cache
+C:\Users\charl\InventoryBatchSystem\obj\Debug\net10.0\ref\InventoryBatchSystem.dll

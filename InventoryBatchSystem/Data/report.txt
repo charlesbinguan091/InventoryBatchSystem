@@ -1,0 +1,6 @@
+===== INVENTORY REPORT =====
+Total Records: 1
+Active: 1
+Inactive: 0
+Total Quantity: 100
+Generated: 22/05/2026 10:36:10 pm
